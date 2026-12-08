@@ -1,14 +1,75 @@
 {
-  "generatedAt": "2026-12-08T03:16:02.920Z",
+  "generatedAt": "2026-12-08T18:01:55.594Z",
   "ktrade": {
     "connected": true,
-    "allocatedMinutes": 0,
-    "consumedMinutes": 0,
-    "remainingMinutes": 0,
-    "utilisation": 0,
-    "conversations": 0,
-    "averageDuration": null,
-    "trend": [],
+    "allocatedMinutes": 10000,
+    "consumedMinutes": 10.6,
+    "remainingMinutes": 9989.4,
+    "utilisation": 0.1,
+    "conversations": 1,
+    "averageDuration": "01:10",
+    "trend": [
+      {
+        "key": "2026-01",
+        "label": "January 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-02",
+        "label": "February 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-03",
+        "label": "March 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-04",
+        "label": "April 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-05",
+        "label": "May 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-06",
+        "label": "June 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-07",
+        "label": "July 2026",
+        "value": 0
+      },
+      {
+        "key": "2026-08",
+        "label": "August 2026",
+        "value": 75
+      },
+      {
+        "key": "2026-09",
+        "label": "September 2026",
+        "value": 93
+      },
+      {
+        "key": "2026-10",
+        "label": "October 2026",
+        "value": 101
+      },
+      {
+        "key": "2026-11",
+        "label": "November 2026",
+        "value": 57
+      },
+      {
+        "key": "2026-12",
+        "label": "December 2026",
+        "value": 1
+      }
+    ],
     "dailyMinutes": [],
     "rawReportCount": 0,
     "statusLevel": "green",
