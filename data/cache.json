@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T04:48:04.457Z",
+  "generatedAt": "2026-12-10T22:21:01.914Z",
   "ktrade": {
     "connected": true,
     "allocatedMinutes": 10000,
-    "consumedMinutes": 11.28,
-    "remainingMinutes": 9988.72,
-    "utilisation": 0.1,
+    "consumedMinutes": 25.83,
+    "remainingMinutes": 9974.17,
+    "utilisation": 0.3,
     "conversations": 1,
-    "averageDuration": "01:07",
+    "averageDuration": "00:45",
     "trend": [
       {
         "key": "2026-01",
@@ -854,6 +854,10 @@
       },
       {
         "key": "2026-12-10",
+        "value": 0
+      },
+      {
+        "key": "2026-12-11",
         "value": 0
       }
     ],
