@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:58:16.065Z",
+  "generatedAt": "2026-12-20T11:55:30.959Z",
   "ktrade": {
     "connected": true,
     "allocatedMinutes": 10000,
@@ -890,6 +890,10 @@
       },
       {
         "key": "2026-12-19",
+        "value": 0
+      },
+      {
+        "key": "2026-12-20",
         "value": 0
       }
     ],
