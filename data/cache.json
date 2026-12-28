@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T18:38:49.899Z",
+  "generatedAt": "2026-12-28T16:11:19.433Z",
   "ktrade": {
     "connected": true,
     "allocatedMinutes": 10000,
-    "consumedMinutes": 1195.95,
-    "remainingMinutes": 8804.05,
-    "utilisation": 12,
-    "conversations": 74,
-    "averageDuration": "01:27",
+    "consumedMinutes": 2033.77,
+    "remainingMinutes": 7966.23,
+    "utilisation": 20.3,
+    "conversations": 103,
+    "averageDuration": "01:25",
     "trend": [
       {
         "key": "2026-01",
@@ -47,27 +47,27 @@
       {
         "key": "2026-08",
         "label": "August 2026",
-        "value": 52
+        "value": 38
       },
       {
         "key": "2026-09",
         "label": "September 2026",
-        "value": 61
+        "value": 46
       },
       {
         "key": "2026-10",
         "label": "October 2026",
-        "value": 65
+        "value": 56
       },
       {
         "key": "2026-11",
         "label": "November 2026",
-        "value": 51
+        "value": 45
       },
       {
         "key": "2026-12",
         "label": "December 2026",
-        "value": 74
+        "value": 103
       }
     ],
     "dailyMinutes": [],
@@ -922,6 +922,10 @@
       },
       {
         "key": "2026-12-27",
+        "value": 0
+      },
+      {
+        "key": "2026-12-28",
         "value": 0
       }
     ],
